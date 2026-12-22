@@ -17,7 +17,7 @@ Me interesa construir producto completo: hablar con quien lo va a usar, entender
 
 Somos un equipo de tres. Trabajo en el **análisis y el modelado** del sistema y en el **desarrollo del backend**. Hoy estamos validando la idea con gente de maquinaria agrícola e ingenieros agrónomos antes de construir el MVP.
 
-🔗 [bitti.it.com](LINK_LANDING_BITTI) · [Código de la landing](LINK_REPO_LANDING_BITTI)
+👥 Proyecto en equipo con [Luca Lombardi](https://github.com/lukalombardi) y [Juan Cruz Petazzi](https://github.com/petazzijuann)
 
 ---
 
@@ -31,7 +31,7 @@ Mi participación:
 - 🧩 **Modelado**: entidades y reglas de negocio del sistema.
 - 🧱 **Backend**: CRUDs y entidades con MikroORM, validación con Zod.
 
-🔹 [Backend](LINK_REPO_BACK_AGROCONTROL) · [Frontend](LINK_REPO_FRONT_AGROCONTROL) · [Demo](LINK_DEMO_AGROCONTROL)
+🔹 [Backend](https://github.com/petazzijuann/Seminario-integrador) · [Frontend](https://github.com/petazzijuann/seminario_integrador_frontend) · hecho con [Luca Lombardi](https://github.com/lukalombardi) y [Juan Cruz Petazzi](https://github.com/petazzijuann)
 
 ---
 
@@ -41,7 +41,7 @@ Tienda web de celulares nuevos y usados, hecha por mí **de punta a punta** y ho
 
 `React` · `Vite` · `Node.js` · `Express` · `Prisma` · `Zod` · `JWT` · `API REST`
 
-🔗 [Ver Renflex](LINK_RENFLEX) · [Código](LINK_REPO_RENFLEX)
+🔗 [Código](https://github.com/AgusRenzi/renflex_portfolio)
 
 ---
 
@@ -51,7 +51,7 @@ Landing y panel de administración para una marca de carteras, con foco en la **
 
 `React` · `Node.js` · `Express` · `API REST`
 
-🔗 [Ver Giulietta](LINK_GIULIETTA) · [Código](LINK_REPO_GIULIETTA)
+🔗 [Código](https://github.com/AgusRenzi/Giullietta_portfolio)
 
 ---
 
@@ -68,18 +68,4 @@ Landing y panel de administración para una marca de carteras, con foco en la **
 ## 📫 Contacto
 
 - 📧 agustingabrielrenzi@gmail.com
-- 💼 [LinkedIn](LINK_LINKEDIN)
-<!--
-**AgusRenzi/agusrenzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 [LinkedIn](https://www.linkedin.com/in/agustin-renzi-b79661373)
