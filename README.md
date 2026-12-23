@@ -35,9 +35,9 @@ Mi participación:
 
 ---
 
-## 🛒 En producción: Renflex
+## 🛒 Renflex
 
-Tienda web de celulares nuevos y usados, hecha por mí **de punta a punta** y hoy **en producción**. Tiene un **cotizador en vivo** (el cliente carga su equipo y ve cuánto pagaría) y un **panel de administración** para gestionar stock, precios y ventas.
+Tienda web de celulares nuevos y usados, hecha por mí **de punta a punta**. Tiene un **cotizador en vivo** (el cliente carga su equipo y ve cuánto pagaría) y un **panel de administración** para gestionar stock, precios y ventas.
 
 `React` · `Vite` · `Node.js` · `Express` · `Prisma` · `Zod` · `JWT` · `API REST`
 
